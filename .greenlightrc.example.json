@@ -1,0 +1,18 @@
+{
+  "repositoryPath": "C:/path/to/disposable-demo-repository",
+  "baseBranch": "main",
+  "allowedSourceRoots": ["src", "app"],
+  "maxChangedFiles": 5,
+  "maxChangedLines": 250,
+  "issueTypes": ["CODE_SMELL", "BUG"],
+  "minimumSeverity": "MINOR",
+  "verifyCommands": [
+    { "command": "npm", "args": ["run", "lint"] },
+    { "command": "npm", "args": ["run", "build"] }
+  ],
+  "analysisCommand": null,
+  "tirionCommand": "tirion",
+  "runBudgetMinutes": 360,
+  "maxIssuesPerRun": 1,
+  "enableDraftPullRequest": false
+}

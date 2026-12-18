@@ -1,4 +1,17 @@
 {
+  "name": "greenlight-night-crew",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A crash-resumable Omega crew that delegates safe SonarQube fixes to Tirion.",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "start": "node src/cli.mjs",
+    "resume": "node src/cli.mjs --resume",
+    "check-config": "node src/cli.mjs --check-config"
+  },
   "dependencies": {
     "@future-agi/omega-core": "^1.5.0",
     "@future-agi/omega-memory": "^1.5.0",
